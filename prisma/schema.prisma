@@ -1,0 +1,193 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Clinic {
+  id                String             @id @default(cuid())
+  name              String
+  dpoName           String             @default("")
+  dpoEmail          String             @default("")
+  createdAt         DateTime           @default(now())
+  auditLogs         AuditLog[]
+  users             User[]
+  physiotherapists  Physiotherapist[]
+  procedures        Procedure[]
+  convenios         Convenio[]
+  imports           CsvImport[]
+  appointments      Appointment[]
+}
+
+model Convenio {
+  id           String         @id @default(cuid())
+  name         String
+  nameKey      String
+  isPrivate    Boolean        @default(false)
+  cents        Int?
+  notes        String         @default("")
+  clinicId     String
+  clinic       Clinic         @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  rates        ConvenioRate[]
+  coverage     Coverage[]
+  appointments Appointment[]
+  createdAt    DateTime       @default(now())
+
+  @@unique([clinicId, nameKey])
+}
+
+model ConvenioRate {
+  id                String          @id @default(cuid())
+  physiotherapistId String
+  physiotherapist   Physiotherapist @relation(fields: [physiotherapistId], references: [id], onDelete: Cascade)
+  convenioId        String
+  convenio          Convenio        @relation(fields: [convenioId], references: [id], onDelete: Cascade)
+  accepts           Boolean         @default(true)
+  cents             Int?
+
+  @@unique([physiotherapistId, convenioId])
+}
+
+model Coverage {
+  id          String    @id @default(cuid())
+  convenioId  String
+  convenio    Convenio  @relation(fields: [convenioId], references: [id], onDelete: Cascade)
+  procedureId String
+  procedure   Procedure @relation(fields: [procedureId], references: [id], onDelete: Cascade)
+  status      String
+  cents       Int?
+  notes       String    @default("")
+
+  @@unique([convenioId, procedureId])
+}
+
+model User {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  sessionVersion  Int       @default(0)
+  termsVersion    String?
+  termsAcceptedAt DateTime?
+  clinicId     String
+  clinic       Clinic   @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  createdAt    DateTime @default(now())
+}
+
+model LoginAttempt {
+  id        String   @id @default(cuid())
+  key       String
+  createdAt DateTime @default(now())
+
+  @@index([key, createdAt])
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  clinicId  String?
+  clinic    Clinic?  @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  userId    String?
+  action    String
+  detail    String   @default("")
+  ip        String   @default("")
+  createdAt DateTime @default(now())
+
+  @@index([clinicId, createdAt])
+}
+
+model Physiotherapist {
+  id             String          @id @default(cuid())
+  name           String
+  nameKey        String
+  active         Boolean         @default(true)
+  acceptsPrivate Boolean?
+  sharePct       Int?
+  notes          String          @default("")
+  clinicId       String
+  clinic         Clinic          @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  rates          Rate[]
+  convenioRates  ConvenioRate[]
+  availability   Availability[]
+  appointments   Appointment[]
+  createdAt      DateTime        @default(now())
+
+  @@unique([clinicId, nameKey])
+}
+
+model Availability {
+  id                String          @id @default(cuid())
+  physiotherapistId String
+  physiotherapist   Physiotherapist @relation(fields: [physiotherapistId], references: [id], onDelete: Cascade)
+  weekday           Int
+  start             String
+  end               String
+}
+
+model Procedure {
+  id           String        @id @default(cuid())
+  name         String
+  nameKey      String
+  defaultCents Int?
+  aliases      String        @default("")
+  clinicId     String
+  clinic       Clinic        @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  rates        Rate[]
+  coverage     Coverage[]
+  appointments Appointment[]
+  createdAt    DateTime      @default(now())
+
+  @@unique([clinicId, nameKey])
+}
+
+model Rate {
+  id                String          @id @default(cuid())
+  physiotherapistId String
+  physiotherapist   Physiotherapist @relation(fields: [physiotherapistId], references: [id], onDelete: Cascade)
+  procedureId       String
+  procedure         Procedure       @relation(fields: [procedureId], references: [id], onDelete: Cascade)
+  allowed           Boolean         @default(true)
+  cents             Int?
+
+  @@unique([physiotherapistId, procedureId])
+}
+
+model CsvImport {
+  id           String        @id @default(cuid())
+  fileName     String
+  totalRows    Int
+  importedRows Int
+  skippedRows  Int
+  clinicId     String
+  clinic       Clinic        @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  appointments Appointment[]
+  createdAt    DateTime      @default(now())
+}
+
+model Appointment {
+  id                String          @id @default(cuid())
+  date              DateTime
+  patientName       String
+  patientKey        String          @default("")
+  physiotherapistId String
+  physiotherapist   Physiotherapist @relation(fields: [physiotherapistId], references: [id], onDelete: Restrict)
+  procedureId       String
+  procedure         Procedure       @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+  convenioId        String?
+  convenio          Convenio?       @relation(fields: [convenioId], references: [id], onDelete: Restrict)
+  grossCents        Int?
+  sharePct          Int?
+  valueCents        Int
+  importId          String
+  import            CsvImport       @relation(fields: [importId], references: [id], onDelete: Cascade)
+  clinicId          String
+  clinic            Clinic          @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  dedupeKey         String
+  createdAt         DateTime        @default(now())
+
+  @@unique([clinicId, dedupeKey])
+  @@index([clinicId, date])
+  @@index([clinicId, patientKey])
+}

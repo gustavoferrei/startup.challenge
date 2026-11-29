@@ -1,0 +1,212 @@
+﻿data;paciente;fisioterapeuta;procedimento;convenio;status
+01/10/2026 13:00;Beatriz Santos;Carla Mendes;Pilates;Unimed;Realizado
+01/10/2026 18:00;Sônia Ribeiro;CARLA MENDES;Pilates;Saúde Bradesco;Realizado
+01/10/2026 14:00;Maria Oliveira;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+01/10/2026 15:00;Carlos Eduardo;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+02/10/2026 08:00;Carlos Eduardo;Ana Lúcia Souza;Pilates;Particular;Cancelado
+02/10/2026 09:00;Tiago Nunes;Ana Lúcia Souza;Pilates;Saúde Bradesco;Realizado
+02/10/2026 11:00;Fernanda Costa;Ana Lúcia Souza;Fisioterapia Ortopédica;;Faltou
+02/10/2026 15:00;Carlos Eduardo;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+03/10/2026 09:00;Paulo Henrique;Patrícia Lima;Pilates;;Realizado
+05/10/2026 10:00;Luciana Martins;Ana Lúcia Souza;Pilates;Saúde Bradesco;Realizado
+05/10/2026 14:00;Beatriz Santos;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+05/10/2026 15:00;Maria Oliveira;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+05/10/2026 17:00;João Pereira;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+06/10/2026 13:00;Renata Gomes;Carla Mendes;Pilates;Saúde Bradesco;Realizado
+06/10/2026 14:00;Paulo Henrique;CARLA MENDES;Pilates;Unimed;Realizado
+06/10/2026 16:00;Beatriz Santos;CARLA MENDES;Fisioterapia Uroginecológica;Unimed;Realizado
+06/10/2026 18:00;Beatriz Santos;Carla Mendes;Fisioterapia Uroginecológica;Unimed;Realizado
+06/10/2026 14:00;Ricardo Alves;JULIANA ROCHA;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+06/10/2026 15:00;Renata Gomes;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+06/10/2026 16:00;Carlos Eduardo;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+07/10/2026 08:00;Paulo Henrique;Ana Lúcia Souza;Pilates;;Realizado
+07/10/2026 10:00;Marcos Vinícius;ANA LUCIA SOUZA;Fisioterapia Ortopédica;;Realizado
+07/10/2026 14:00;Ricardo Alves;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+07/10/2026 16:00;Luciana Martins;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+07/10/2026 13:00;Maria Oliveira;PATRICIA LIMA;Pilates;Particular;Realizado
+07/10/2026 14:00;Sônia Ribeiro;Patrícia Lima;Drenagem Linfática;Particular;Realizado
+07/10/2026 15:00;Paulo Henrique;PATRICIA LIMA;Acupuntura;;Realizado
+07/10/2026 16:00;Maria Oliveira;Patrícia Lima;Drenagem Linfática;Particular;Realizado
+08/10/2026 13:00;Fernanda Costa;CARLA MENDES;Pilates;;Realizado
+08/10/2026 14:00;Maria Oliveira;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+08/10/2026 16:00;Carlos Eduardo;Carla Mendes;Pilates;;Realizado
+08/10/2026 17:00;Beatriz Santos;Carla Mendes;Pilates;Saúde Bradesco;Faltou
+08/10/2026 14:00;Paulo Henrique;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+08/10/2026 15:00;Sônia Ribeiro;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+08/10/2026 17:00;Ricardo Alves;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+09/10/2026 08:00;Ricardo Alves;Ana Lúcia Souza;Pilates;Saúde Bradesco;Realizado
+09/10/2026 11:00;Paulo Henrique;Ana Lúcia Souza;Fisioterapia Ortopédica;Particular;Realizado
+09/10/2026 14:00;Maria Oliveira;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+09/10/2026 15:00;João Pereira;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+09/10/2026 16:00;Paulo Henrique;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+09/10/2026 17:00;Tiago Nunes;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+10/10/2026 10:00;Beatriz Santos;Patrícia Lima;Acupuntura;Particular;Realizado
+10/10/2026 11:00;Carlos Eduardo;Patrícia Lima;Drenagem Linfática;;Realizado
+12/10/2026 08:00;Tiago Nunes;ANA LUCIA SOUZA;Pilates;Saúde Bradesco;Realizado
+12/10/2026 10:00;Ricardo Alves;ANA LUCIA SOUZA;Fisioterapia Ortopédica;Saúde Bradesco;Realizado
+12/10/2026 11:00;Ricardo Alves;Ana Lúcia Souza;Pilates;;Realizado
+12/10/2026 17:00;Ricardo Alves;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+13/10/2026 14:00;Sônia Ribeiro;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+13/10/2026 15:00;João Pereira;Carla Mendes;Fisioterapia Uroginecológica;Unimed;Realizado
+13/10/2026 16:00;Marcos Vinícius;Carla Mendes;Pilates;Particular;Realizado
+13/10/2026 17:00;Luciana Martins;Carla Mendes;Fisioterapia Uroginecológica;Saúde Bradesco;Realizado
+13/10/2026 14:00;Beatriz Santos;JULIANA ROCHA;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+13/10/2026 17:00;Carlos Eduardo;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+14/10/2026 08:00;Ricardo Alves;ANA LUCIA SOUZA;Pilates;Saúde Bradesco;Realizado
+14/10/2026 14:00;Sônia Ribeiro;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+14/10/2026 17:00;Paulo Henrique;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+14/10/2026 15:00;Sônia Ribeiro;Patrícia Lima;Pilates;;Realizado
+15/10/2026 14:00;Marcos Vinícius;Carla Mendes;Pilates;;Realizado
+15/10/2026 15:00;Tiago Nunes;Carla Mendes;Fisioterapia Uroginecológica;;Realizado
+15/10/2026 16:00;Renata Gomes;Carla Mendes;Fisioterapia Uroginecológica;;Realizado
+15/10/2026 17:00;Tiago Nunes;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+15/10/2026 18:00;Tiago Nunes;Carla Mendes;Pilates;Unimed;Realizado
+15/10/2026 17:00;Beatriz Santos;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+16/10/2026 08:00;Paulo Henrique;Ana Lúcia Souza;RPG (Reeducação Postural Global);;Realizado
+17/10/2026 08:00;Sônia Ribeiro;Patrícia Lima;Acupuntura;;Realizado
+17/10/2026 10:00;Marcos Vinícius;Patrícia Lima;Pilates;;Realizado
+17/10/2026 11:00;Sônia Ribeiro;Patrícia Lima;Drenagem Linfática;Particular;Realizado
+19/10/2026 08:00;Tiago Nunes;Ana Lúcia Souza;Fisioterapia Ortopédica;;Realizado
+19/10/2026 10:00;Marcos Vinícius;Ana Lúcia Souza;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+19/10/2026 11:00;Luciana Martins;Ana Lúcia Souza;Fisioterapia Ortopédica;;Realizado
+19/10/2026 14:00;Maria Oliveira;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+19/10/2026 15:00;Paulo Henrique;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+19/10/2026 16:00;Marcos Vinícius;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+19/10/2026 17:00;Luciana Martins;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+20/10/2026 13:00;Ricardo Alves;Carla Mendes;Pilates;Saúde Bradesco;Realizado
+20/10/2026 14:00;Carlos Eduardo;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+20/10/2026 18:00;Marcos Vinícius;CARLA MENDES;Pilates;;Realizado
+20/10/2026 14:00;João Pereira;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+20/10/2026 16:00;Beatriz Santos;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+20/10/2026 17:00;Paulo Henrique;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+21/10/2026 10:00;Paulo Henrique;ANA LUCIA SOUZA;RPG (Reeducação Postural Global);;Realizado
+21/10/2026 15:00;Marcos Vinícius;JULIANA ROCHA;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+21/10/2026 16:00;Beatriz Santos;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+21/10/2026 17:00;Renata Gomes;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+21/10/2026 13:00;Renata Gomes;PATRICIA LIMA;Acupuntura;;Realizado
+21/10/2026 14:00;João Pereira;Patrícia Lima;Pilates;Particular;Realizado
+21/10/2026 15:00;Beatriz Santos;Patrícia Lima;Drenagem Linfática;Particular;Realizado
+22/10/2026 13:00;Sônia Ribeiro;Carla Mendes;Pilates;Particular;Realizado
+22/10/2026 16:00;Maria Oliveira;CARLA MENDES;Pilates;;Realizado
+22/10/2026 17:00;Paulo Henrique;CARLA MENDES;Fisioterapia Uroginecológica;Particular;Realizado
+22/10/2026 18:00;Ricardo Alves;Carla Mendes;Pilates;Unimed;Realizado
+22/10/2026 14:00;João Pereira;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+22/10/2026 16:00;Beatriz Santos;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+22/10/2026 17:00;Ricardo Alves;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+23/10/2026 10:00;Paulo Henrique;Ana Lúcia Souza;RPG (Reeducação Postural Global);Sul América Individual;Realizado
+23/10/2026 11:00;Tiago Nunes;Ana Lúcia Souza;RPG (Reeducação Postural Global);;Realizado
+23/10/2026 15:00;Tiago Nunes;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+24/10/2026 09:00;Marcos Vinícius;PATRICIA LIMA;Drenagem Linfática;Particular;Realizado
+24/10/2026 10:00;Beatriz Santos;Patrícia Lima;Acupuntura;;Realizado
+24/10/2026 11:00;Fernanda Costa;PATRICIA LIMA;Pilates;;Realizado
+26/10/2026 09:00;Ricardo Alves;ANA LUCIA SOUZA;RPG (Reeducação Postural Global);Saúde Bradesco;Realizado
+26/10/2026 11:00;João Pereira;Ana Lúcia Souza;Fisioterapia Ortopédica;Saúde Bradesco;Realizado
+26/10/2026 14:00;Maria Oliveira;JULIANA ROCHA;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+26/10/2026 15:00;Sônia Ribeiro;JULIANA ROCHA;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+26/10/2026 16:00;João Pereira;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+26/10/2026 17:00;Renata Gomes;JULIANA ROCHA;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+27/10/2026 13:00;Tiago Nunes;Carla Mendes;Pilates;Particular;Realizado
+27/10/2026 14:00;Carlos Eduardo;Carla Mendes;Pilates;Unimed;Realizado
+27/10/2026 15:00;Fernanda Costa;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+27/10/2026 16:00;Paulo Henrique;CARLA MENDES;Pilates;Unimed;Realizado
+27/10/2026 17:00;Paulo Henrique;Carla Mendes;Fisioterapia Uroginecológica;Saúde Bradesco;Realizado
+27/10/2026 15:00;Tiago Nunes;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+27/10/2026 16:00;Paulo Henrique;JULIANA ROCHA;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+27/10/2026 17:00;Tiago Nunes;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+28/10/2026 09:00;Maria Oliveira;Ana Lúcia Souza;Fisioterapia Ortopédica;Sul América Individual;Realizado
+28/10/2026 10:00;Paulo Henrique;Ana Lúcia Souza;RPG (Reeducação Postural Global);Saúde Bradesco;Realizado
+28/10/2026 11:00;Fernanda Costa;Ana Lúcia Souza;Pilates;Saúde Bradesco;Realizado
+28/10/2026 14:00;Marcos Vinícius;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+28/10/2026 15:00;Beatriz Santos;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+28/10/2026 13:00;Ricardo Alves;Patrícia Lima;Drenagem Linfática;Particular;Realizado
+28/10/2026 14:00;Maria Oliveira;Patrícia Lima;Drenagem Linfática;;Realizado
+29/10/2026 18:00;Beatriz Santos;CARLA MENDES;Pilates;;Realizado
+30/10/2026 08:00;João Pereira;Ana Lúcia Souza;RPG (Reeducação Postural Global);;Realizado
+30/10/2026 10:00;Ricardo Alves;ANA LUCIA SOUZA;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+30/10/2026 17:00;Beatriz Santos;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+31/10/2026 11:00;Renata Gomes;Patrícia Lima;Acupuntura;Particular;Realizado
+02/11/2026 09:00;Marcos Vinícius;Ana Lúcia Souza;Pilates;Particular;Realizado
+02/11/2026 14:00;Fernanda Costa;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+03/11/2026 13:00;João Pereira;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+03/11/2026 14:00;Fernanda Costa;Carla Mendes;Pilates;Saúde Bradesco;Realizado
+03/11/2026 15:00;Maria Oliveira;Carla Mendes;Pilates;;Realizado
+03/11/2026 16:00;Maria Oliveira;CARLA MENDES;Pilates;;Realizado
+03/11/2026 15:00;Carlos Eduardo;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+04/11/2026 08:00;Carlos Eduardo;Ana Lúcia Souza;RPG (Reeducação Postural Global);;Realizado
+04/11/2026 10:00;Ricardo Alves;Ana Lúcia Souza;RPG (Reeducação Postural Global);;Realizado
+04/11/2026 11:00;Tiago Nunes;Ana Lúcia Souza;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+04/11/2026 14:00;Carlos Eduardo;JULIANA ROCHA;Fisioterapia Ortopédica;Sepaco Auto Gestão;Faltou
+04/11/2026 13:00;Renata Gomes;Patrícia Lima;Acupuntura;Particular;Realizado
+04/11/2026 14:00;Beatriz Santos;PATRICIA LIMA;Drenagem Linfática;;Realizado
+05/11/2026 15:00;Paulo Henrique;Carla Mendes;Fisioterapia Uroginecológica;Unimed;Realizado
+05/11/2026 17:00;Luciana Martins;Carla Mendes;Pilates;Unimed;Realizado
+05/11/2026 14:00;Luciana Martins;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+05/11/2026 15:00;Ricardo Alves;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+05/11/2026 17:00;Maria Oliveira;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+06/11/2026 08:00;Carlos Eduardo;ANA LUCIA SOUZA;RPG (Reeducação Postural Global);Saúde Bradesco;Realizado
+06/11/2026 09:00;Fernanda Costa;ANA LUCIA SOUZA;Fisioterapia Ortopédica;Saúde Bradesco;Realizado
+06/11/2026 11:00;Paulo Henrique;Ana Lúcia Souza;Fisioterapia Ortopédica;Sul América Individual;Realizado
+06/11/2026 14:00;Ricardo Alves;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+06/11/2026 15:00;Carlos Eduardo;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+07/11/2026 08:00;Renata Gomes;Patrícia Lima;Acupuntura;;Realizado
+07/11/2026 11:00;Renata Gomes;Patrícia Lima;Drenagem Linfática;;Realizado
+09/11/2026 09:00;Tiago Nunes;Ana Lúcia Souza;Fisioterapia Ortopédica;Particular;Realizado
+09/11/2026 14:00;Renata Gomes;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+09/11/2026 15:00;Fernanda Costa;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+09/11/2026 17:00;Fernanda Costa;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+10/11/2026 14:00;Maria Oliveira;Carla Mendes;Fisioterapia Uroginecológica;;Realizado
+10/11/2026 15:00;Paulo Henrique;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+10/11/2026 16:00;Sônia Ribeiro;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+10/11/2026 18:00;João Pereira;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+10/11/2026 16:00;Tiago Nunes;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+10/11/2026 17:00;Fernanda Costa;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+11/11/2026 08:00;Beatriz Santos;Ana Lúcia Souza;Pilates;;Realizado
+11/11/2026 10:00;Sônia Ribeiro;Ana Lúcia Souza;RPG (Reeducação Postural Global);Saúde Bradesco;Desmarcado
+11/11/2026 14:00;Paulo Henrique;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+11/11/2026 13:00;Carlos Eduardo;Patrícia Lima;Pilates;Particular;Realizado
+11/11/2026 15:00;Tiago Nunes;Patrícia Lima;Acupuntura;Particular;Realizado
+12/11/2026 15:00;Luciana Martins;CARLA MENDES;Fisioterapia Uroginecológica;Saúde Bradesco;Realizado
+12/11/2026 18:00;Maria Oliveira;Carla Mendes;Pilates;Unimed;Realizado
+12/11/2026 16:00;Maria Oliveira;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+12/11/2026 17:00;Tiago Nunes;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+13/11/2026 08:00;Beatriz Santos;ANA LUCIA SOUZA;Pilates;Saúde Bradesco;Realizado
+13/11/2026 10:00;Sônia Ribeiro;Ana Lúcia Souza;RPG (Reeducação Postural Global);Particular;Realizado
+13/11/2026 15:00;Fernanda Costa;JULIANA ROCHA;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+13/11/2026 16:00;João Pereira;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+14/11/2026 09:00;Fernanda Costa;Patrícia Lima;Acupuntura;;Realizado
+14/11/2026 10:00;Ricardo Alves;Patrícia Lima;Acupuntura;Particular;Realizado
+14/11/2026 11:00;Maria Oliveira;PATRICIA LIMA;Acupuntura;;Realizado
+16/11/2026 08:00;Fernanda Costa;ANA LUCIA SOUZA;Pilates;Saúde Bradesco;Realizado
+16/11/2026 10:00;Renata Gomes;Ana Lúcia Souza;Pilates;Particular;Realizado
+16/11/2026 17:00;Tiago Nunes;Juliana Rocha;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+17/11/2026 13:00;Renata Gomes;Carla Mendes;Fisioterapia Uroginecológica;Unimed;Realizado
+17/11/2026 14:00;Carlos Eduardo;Carla Mendes;Pilates;Unimed;Realizado
+17/11/2026 15:00;Sônia Ribeiro;Carla Mendes;Fisioterapia Uroginecológica;Particular;Realizado
+17/11/2026 18:00;João Pereira;Carla Mendes;Fisioterapia Uroginecológica;;Realizado
+17/11/2026 14:00;Carlos Eduardo;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+17/11/2026 16:00;Ricardo Alves;JULIANA ROCHA;Fisioterapia Neurológica;AMIL (100 à 200);Realizado
+18/11/2026 09:00;Luciana Martins;Ana Lúcia Souza;Fisioterapia Ortopédica;Sul América Individual;Realizado
+18/11/2026 10:00;Paulo Henrique;Ana Lúcia Souza;Fisioterapia Ortopédica;Saúde Bradesco;Realizado
+18/11/2026 11:00;Renata Gomes;Ana Lúcia Souza;Pilates;Saúde Bradesco;Realizado
+18/11/2026 14:00;Sônia Ribeiro;JULIANA ROCHA;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+18/11/2026 17:00;Sônia Ribeiro;Juliana Rocha;Fisioterapia Ortopédica;AMIL (100 à 200);Realizado
+18/11/2026 14:00;Fernanda Costa;Patrícia Lima;Acupuntura;;Realizado
+19/11/2026 13:00;João Pereira;Carla Mendes;Pilates;Saúde Bradesco;Realizado
+19/11/2026 15:00;Renata Gomes;Carla Mendes;Pilates;;Realizado
+19/11/2026 16:00;Marcos Vinícius;Carla Mendes;Fisioterapia Uroginecológica;Saúde Bradesco;Realizado
+19/11/2026 14:00;Ricardo Alves;Juliana Rocha;Fisioterapia Ortopédica;Sepaco Auto Gestão;Realizado
+19/11/2026 17:00;Tiago Nunes;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+20/11/2026 09:00;Marcos Vinícius;Ana Lúcia Souza;RPG (Reeducação Postural Global);Particular;Realizado
+20/11/2026 11:00;Carlos Eduardo;Ana Lúcia Souza;RPG (Reeducação Postural Global);;Realizado
+20/11/2026 14:00;Carlos Eduardo;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+20/11/2026 16:00;Maria Oliveira;Juliana Rocha;Fisioterapia Neurológica;Sepaco Auto Gestão;Realizado
+31/11/2026 09:00;Maria Oliveira;Carla Mendes;Pilates;;Realizado
+12/11/2026 10:00;João Pereira;Roberta Dias;Pilates;Unimed;Realizado
+13/11/2026 11:00;Fernanda Costa;Patrícia Lima;Hidroterapia;;Realizado
+;Ricardo Alves;Ana Lúcia Souza;Pilates;Particular;Realizado
+14/11/2026 09:00;Renata Gomes;Patrícia Lima;RPG (Reeducação Postural Global);;Realizado
+16/11/2026 09:00;Tiago Nunes;Ana Lúcia Souza;Pilates;AMIL (100 à 200);Realizado
+16/11/2026 10:00;Sônia Ribeiro;Ana Lúcia Souza;RPG (Reeducação Postural Global);AMIL (100 à 200);Realizado
+17/11/2026 15:00;Paulo Henrique;Juliana Rocha;Fisioterapia Neurológica;Particular;Realizado
+18/11/2026 15:00;Beatriz Santos;Carla Mendes;Pilates;Golden Cross;Realizado
+01/10/2026 13:00;Beatriz Santos;Carla Mendes;Pilates;Unimed;Realizado
